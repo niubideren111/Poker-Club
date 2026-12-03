@@ -1,4 +1,4 @@
-# 德州扑克俱乐部源码｜德州源码 |私人局、俱乐部与多人牌桌
+# 德州扑克俱乐部与私人局源码｜德州源码|Unity/Lua + C++/Tars 架构
 
 <p align="center"><strong>Texas Hold'em Poker Club Source Code</strong><br>Unity / Lua 客户端资料 · C++ / Tars 服务端片段 · 俱乐部牌桌 API · 构建与热更新文档</p>
 
@@ -6,7 +6,11 @@
 
 <p align="center"><img src="docs/assets/seo/social-preview.jpg" width="900" alt="德州扑克俱乐部源码与私人局项目展示"></p>
 
-这是一个面向**德州扑克俱乐部、私人局和多人牌桌**场景的源码与技术资料仓库。公开内容包含 Unity/Lua 客户端资料、C++ 服务端代码片段、Tars 接口、俱乐部牌桌 API、构建脚本、Lua 规范与热更新文档。
+> **Texas Hold'em Poker Club Source Code · 德州扑克源码 · 德州源码 · 德州俱乐部源码 · 德州私人局源码**
+
+这是一个面向**德州扑克俱乐部、私人局和多人牌桌**场景的源码与架构资料库。我们公开了 Unity/Lua 客户端资料、C++ 服务端代码片段、Tars 接口定义、俱乐部牌桌 API 以及构建脚本和热更新文档。
+
+无论你是想研究**俱乐部系统的业务逻辑**、**基于 Tars 的微服务架构**，还是 **Unity 客户端的热更新流程**，本仓库提供的代码片段、接口定义和开发文档都能为你提供极具价值的参考。
 
 > 搜索定位：德州扑克源码、德州俱乐部源码、德州扑克俱乐部源码、德州私人局源码、德州撲克源碼、Texas Hold'em source code、poker club source code。
 
@@ -21,7 +25,18 @@
 | 构建工具 | 公共库、游戏模块、服务模块构建与清理脚本 | Linux 编译入口与工程结构 |
 | 多语言展示 | 简体中文、繁體中文、English README 与 Pages | 面向不同地区检索和阅读 |
 
+
+## 🚀 核心参考价值
+
+*   **俱乐部系统架构**：提供创建/加入俱乐部、创建俱乐部牌桌的 API 请求与响应定义，是研究俱乐部业务逻辑的绝佳入口。
+*   **Tars RPC 服务定义**：通过 `ActivityServant.tars` 等文件，展示了如何在 C++ 项目中组织微服务接口，适合研究分布式服务拆分。
+*   **客户端热更新方案**：提供了完整的 `热更新流程.docx` 和 `Lua编码规范.docx`，是移动端游戏热更架构的实用参考资料。
+*   **工程化构建脚本**：提供了一套完整的 Shell 构建脚本（`all_build.sh`、`build_servant.sh` 等），展示了 Linux 下 C++ 工程的编译组织方式。
+
 ## 产品截图
+**会员与账户：个人资料、账户入口及俱乐部相关功能。
+**多人牌桌：座位、底池、公共牌、下注与操作区。
+**大厅与玩法：创建、加入、私人房和玩法筛选入口。
 
 <table>
   <tr>
@@ -61,7 +76,7 @@ flowchart LR
     H[Shell 构建脚本] --> E
 ```
 
-| 层级 | 技术或资料 | 说明 |
+## | 层级 | 技术或资料 | 说明 |
 |---|---|---|
 | 客户端 | Unity、C# | 移动端界面与引擎层资料 |
 | 脚本层 | Lua | 业务脚本、编码规范与热更新流程 |
@@ -92,23 +107,11 @@ cd dezhou-poker-club-source-code
 
 该仓库公开的是源码片段、接口、脚本、开发文档和产品截图。能否独立编译运行应以实际依赖、资源、配置和未公开模块为准。请先阅读 [`SOURCE-INVENTORY.md`](SOURCE-INVENTORY.md) 和许可证。
 
-## 常见问题
 
-### 这是完整、开箱即用的德州扑克工程吗？
+## 公开范围说明
+本仓库公开的是源码片段、接口、脚本、开发文档和产品截图。能否独立编译运行应以实际依赖、资源、配置和未公开模块为准。
 
-仓库公开内容可以用于了解俱乐部、牌桌接口和服务组织，但不能仅凭当前公开文件承诺完整构建。README 会明确区分公开代码、产品截图和未公开依赖。
-
-### 这是德州俱乐部源码还是私人局源码？
-
-产品界面同时包含俱乐部、创建/加入牌局和私人房入口；公开 API 重点覆盖俱乐部创建、加入及俱乐部牌桌。
-
-### 从哪里开始阅读服务端？
-
-先看 `ActivityServant.tars` 和 `SOURCE-INVENTORY.md`，再阅读 `external` 目录与构建脚本。
-
-### 如何查看图文页面？
-
-访问 [GitHub Pages 简体中文页面](https://niubideren111.github.io/dezhou-poker-club-source-code/zh-cn/)，也可切换繁體中文和 English。
+本项目仅用于软件工程学习、架构研究和合法二次开发。请勿提交生产密码、数据库连接、签名私钥、访问令牌或真实玩家数据。产品素材、第三方资源与完整交付范围应分别确认授权。
 
 ## 许可、安全与联系
 
@@ -123,3 +126,10 @@ cd dezhou-poker-club-source-code
 
 - [Texas-Hold-em-source-code](https://github.com/niubideren111/Texas-Hold-em-source-code)
 - [Texas-Hold-em-Tournament-Source-Code](https://github.com/niubideren111/Texas-Hold-em-Tournament-Source-Code)
+
+## 联系方式
+Telegram: @fox_lovemyself
+
+GitHub Issues: 欢迎在仓库内提交 Issue 进行技术交流。
+
+关键词：德州扑克源码, 德州源码, 德州俱乐部源码, 德州私人局源码, Texas Hold'em Source Code, Poker Club, Tars RPC, Unity Lua.
